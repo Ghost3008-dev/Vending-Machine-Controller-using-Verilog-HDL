@@ -125,12 +125,5 @@ The simulation waveform confirms the correct operation of the FSM, including bal
 
 ---
 
-## 👨‍💻 Author
 
-**Arpit Rajput**
-
-🎓 B.Tech Electronics Engineering (EXTC)  
-🏫 Veermata Jijabai Technological Institute (VJTI), Mumbai
-
----
 
